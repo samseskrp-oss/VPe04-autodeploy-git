@@ -1,0 +1,7 @@
+.docker-tmp/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+*.zip
